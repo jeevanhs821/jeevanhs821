@@ -8,9 +8,7 @@
 <h3 align="center">Aspiring Software Developer | Final-Year Information Science & Engineering Student</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software_Developer-00C7FF?style=for-the-badge&logo=code&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Enthusiast-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Building_Projects-00C853?style=for-the-badge&logo=github&logoColor=white" />
+  Building projects • Learning every day • Turning ideas into applications 🚀
 </p>
 
 ---
@@ -29,35 +27,20 @@
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
+HTML • CSS • JavaScript • Python • Java
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
+### Web Development
+Bootstrap • Node.js • Express.js
 
-### Web Development & Database
+### Database
+MySQL • Supabase
 
-<p>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-</p>
+### Tools
+Git • GitHub • VS Code • Vercel
 
-### Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
+### Interests
+Generative AI • Artificial Intelligence • Problem Solving
 
 ---
 
@@ -69,7 +52,7 @@ A modern grocery delivery application inspired by quick-commerce platforms, feat
 
 **Technologies:** HTML, CSS, JavaScript, Node.js, Supabase
 
-[🔗 View Tezly on GitHub](https://github.com/jeevanhs821/Tezly)
+🔗 [View Tezly on GitHub](https://github.com/jeevanhs821/Tezly)
 
 ### ✍️ AIRScript AI — Real-Time Air Writing Recognition
 
@@ -81,13 +64,13 @@ A touchless writing recognition system that uses hand tracking and deep learning
 
 A space-themed runner game featuring obstacles, movement mechanics, and an interactive gameplay experience.
 
-[🔗 View Space Escape Runner](https://github.com/jeevanhs821/Space-Escape-Runner)
+🔗 [View Space Escape Runner](https://github.com/jeevanhs821/Space-Escape-Runner)
 
 ### 🎮 Space Escape Runner — Mobile Version
 
 A mobile-oriented version of my space runner project.
 
-[🔗 View Mobile Version](https://github.com/jeevanhs821/Space-Escape-Runner-)
+🔗 [View Mobile Version](https://github.com/jeevanhs821/Space-Escape-Runner-)
 
 ### 🌐 Personal Portfolio
 
@@ -95,7 +78,7 @@ A personal portfolio website showcasing my skills, projects, and developer journ
 
 **Technologies:** HTML, CSS
 
-[🔗 Visit My GitHub](https://github.com/jeevanhs821)
+🔗 [Explore My GitHub Repositories](https://github.com/jeevanhs821?tab=repositories)
 
 ---
 
@@ -110,28 +93,24 @@ A personal portfolio website showcasing my skills, projects, and developer journ
 
 ---
 
-## 📈 My GitHub Activity
+## 📈 My GitHub Journey
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GitHub-Active_Developer-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Always-Learning-00C7FF?style=for-the-badge&logo=bookstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/Always-Building-00C853?style=for-the-badge&logo=rocket&logoColor=white" />
-</p>
+💻 Building projects and improving my coding skills
+
+🌱 Learning new technologies step by step
+
+🚀 Exploring software development and AI
+
+🎯 Working towards becoming a skilled Software Developer
 
 ---
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jeevan-h-s/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/jeevanhs821">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:jeevanhs821@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/jeevan-h-s/">LinkedIn</a> •
+  <a href="https://github.com/jeevanhs821">GitHub</a> •
+  <a href="mailto:jeevanhs821@gmail.com">Email Me</a>
 </p>
 
 ---

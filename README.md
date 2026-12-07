@@ -5,18 +5,12 @@
 
 <h1 align="center">Hey 👋, I'm Jeevan H S</h1>
 
-<h3 align="center">
-  Aspiring Software Developer | Final-Year Information Science Engineering Student
-</h3>
+<h3 align="center">Aspiring Software Developer | Final-Year Information Science & Engineering Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Projects+%F0%9F%9A%80;Learning+New+Technologies+%F0%9F%92%BB;Exploring+Web+Development+%26+AI;Turning+Ideas+Into+Applications+%E2%9C%A8" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/jeevanhs821">
-    <img src="https://komarev.com/ghpvc/?username=jeevanhs821&label=Profile%20Views&color=00ffff&style=for-the-badge" alt="Profile views" />
-  </a>
+  <img src="https://img.shields.io/badge/Software_Developer-00C7FF?style=for-the-badge&logo=code&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Enthusiast-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Building_Projects-00C853?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
@@ -25,34 +19,44 @@
 
 - 🎓 Final-year Information Science & Engineering student
 - 💻 Aspiring Software Developer passionate about building applications
-- 🌱 Currently improving my programming, web development, and problem-solving skills
-- 🤖 Interested in Artificial Intelligence, Generative AI, and modern software technologies
+- 🌱 Improving my programming, web development, and problem-solving skills
+- 🤖 Interested in Artificial Intelligence and Generative AI
 - 🚀 Enjoy building projects that solve real-world problems
 - 🎯 Preparing for software developer opportunities and placements
-- ⚡ Believe in learning by building and improving every day
+- ⚡ Learning by building and improving every day
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
 ### Web Development & Database
+
 <p>
-  <img src="https://skillicons.dev/icons?i=bootstrap,nodejs,express,mongodb,mysql,supabase" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 </p>
 
 ### Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
-</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Problem%20Solving-007ACC?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
@@ -61,37 +65,37 @@
 
 ### 🛒 Tezly — Grocery Delivery Web App
 
-A modern grocery delivery application inspired by quick-commerce platforms, featuring product discovery, cart management, checkout, orders, and delivery workflows.
+A modern grocery delivery application inspired by quick-commerce platforms, featuring product discovery, cart management, checkout, order history, and delivery workflows.
 
-**Tech:** HTML, CSS, JavaScript, Node.js, Supabase
+**Technologies:** HTML, CSS, JavaScript, Node.js, Supabase
 
-🔗 [View Project on GitHub](https://github.com/jeevanhs821/tezlt-rea-blinkit)
+[🔗 View Tezly on GitHub](https://github.com/jeevanhs821/Tezly)
 
 ### ✍️ AIRScript AI — Real-Time Air Writing Recognition
 
 A touchless writing recognition system that uses hand tracking and deep learning to recognize handwritten letters and numbers through webcam-based air gestures.
 
-**Tech:** Python, OpenCV, MediaPipe, CNN, LSTM
+**Technologies:** Python, OpenCV, MediaPipe, CNN, LSTM
 
 ### 🚀 Space Escape Runner
 
 A space-themed runner game featuring obstacles, movement mechanics, and an interactive gameplay experience.
 
-🔗 [View Project on GitHub](https://github.com/jeevanhs821/Space-Escape-Runner)
+[🔗 View Space Escape Runner](https://github.com/jeevanhs821/Space-Escape-Runner)
 
 ### 🎮 Space Escape Runner — Mobile Version
 
-Explore the mobile-oriented version of my space runner project.
+A mobile-oriented version of my space runner project.
 
-🔗 [View Project on GitHub](https://github.com/jeevanhs821/Space-Escape-Runner-)
+[🔗 View Mobile Version](https://github.com/jeevanhs821/Space-Escape-Runner-)
 
 ### 🌐 Personal Portfolio
 
 A personal portfolio website showcasing my skills, projects, and developer journey.
 
-**Tech:** HTML, CSS
+**Technologies:** HTML, CSS
 
-🔗 [Visit GitHub Profile](https://github.com/jeevanhs821)
+[🔗 Visit My GitHub](https://github.com/jeevanhs821)
 
 ---
 
@@ -106,23 +110,12 @@ A personal portfolio website showcasing my skills, projects, and developer journ
 
 ---
 
-## 📊 GitHub Stats
+## 📈 My GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeevanhs821&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanhs821&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jeevanhs821&theme=tokyonight&hide_border=true" width="75%" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jeevanhs821/jeevanhs821/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+  <img src="https://img.shields.io/badge/GitHub-Active_Developer-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Always-Learning-00C7FF?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Always-Building-00C853?style=for-the-badge&logo=rocket&logoColor=white" />
 </p>
 
 ---
@@ -148,5 +141,5 @@ A personal portfolio website showcasing my skills, projects, and developer journ
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my GitHub profile! Let's build something amazing 🚀</i>
+  Thanks for visiting my GitHub profile! Let's build something amazing 🚀
 </p>

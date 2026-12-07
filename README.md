@@ -28,18 +28,23 @@
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+
 HTML • CSS • JavaScript • Python • Java
 
 ### Web Development
+
 Bootstrap • Node.js • Express.js
 
 ### Database
+
 MySQL • Supabase
 
 ### Tools
+
 Git • GitHub • VS Code • Vercel
 
 ### Interests
+
 Generative AI • Artificial Intelligence • Problem Solving
 
 ---

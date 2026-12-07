@@ -3,103 +3,118 @@
   <img src="./assets/Jeevan H S_ Neon Coding Dreams.png" width="100%" alt="Jeevan H S Neon Coding Dreams Banner" />
 </p>
 
+<h1 align="center">Hey 👋, I'm Jeevan H S</h1>
+
+<h3 align="center">
+  Aspiring Software Developer | Final-Year Information Science Engineering Student
+</h3>
+
 <p align="center">
-  <a href="https://github.com/jeevanhs821">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=5EEAD4&center=true&vCenter=true&width=880&lines=Jeevan+H+S+%7C+Aspiring+Software+Developer;Building+Projects+%7C+Learning+Every+Day;HTML+%2F+CSS+%2F+JavaScript+%2F+Python;Turning+Ideas+Into+Real+Applications" alt="Typing banner" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Projects+%F0%9F%9A%80;Learning+New+Technologies+%F0%9F%92%BB;Exploring+Web+Development+%26+AI;Turning+Ideas+Into+Applications+%E2%9C%A8" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jeevan-h-s/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://github.com/jeevanhs821">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="GitHub" />
+    <img src="https://komarev.com/ghpvc/?username=jeevanhs821&label=Profile%20Views&color=00ffff&style=for-the-badge" alt="Profile views" />
   </a>
-  <a href="mailto:jeevanhs821@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jeevanhs821&style=flat&color=5EEAD4&label=Profile+Views" alt="Profile views" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img src="./assets/profile.png" align="right" width="160" alt="Jeevan H S" />
-
-Hi, I'm **Jeevan H S** 👋
-
-I'm a final-year Information Science and Engineering student from Karnataka, India 🇮🇳, passionate about software development, web technologies, and building real-world applications.
-
-I enjoy exploring new technologies, solving problems, and turning creative ideas into practical projects.
-
 - 🎓 Final-year Information Science & Engineering student
-- 💻 Aspiring Software Developer
-- 🌱 Currently improving my programming and full-stack development skills
-- 🚀 Building web applications, AI-powered projects, and interactive games
-- 🧠 Exploring Generative AI, SQL, and modern development tools
-- 🤝 Open to collaboration, learning opportunities, and entry-level developer roles
-- 🎯 My goal: Build useful software, grow as a developer, and keep shipping projects
+- 💻 Aspiring Software Developer passionate about building applications
+- 🌱 Currently improving my programming, web development, and problem-solving skills
+- 🤖 Interested in Artificial Intelligence, Generative AI, and modern software technologies
+- 🚀 Enjoy building projects that solve real-world problems
+- 🎯 Preparing for software developer opportunities and placements
+- ⚡ Believe in learning by building and improving every day
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap,git,github,vscode&perline=4" alt="Tech stack" />
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/Responsive_Design-5EEAD4?style=for-the-badge&logo=css3&logoColor=black" alt="Responsive Design" />
+### Web Development & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=bootstrap,nodejs,express,mongodb,mysql,supabase" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problem%20Solving-007ACC?style=for-the-badge&logo=leetcode&logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| 🛒 **[Tezly – Grocery Delivery App](https://github.com/jeevanhs821/tezlt-rea-blinkit)** | Blinkit-inspired grocery shopping app with product browsing, cart, checkout, orders, and delivery tracking. | HTML, CSS, JavaScript, Node.js, Supabase |
-| 🤖 **AIRScript AI** | Real-time air-writing recognition system using hand gestures to recognize letters and numbers through a webcam. | Python, OpenCV, MediaPipe, CNN, LSTM |
-| 🎮 **[Space Escape Runner](https://github.com/jeevanhs821/Space-Escape-Runner)** | Interactive browser game with space-themed gameplay and animations. | HTML, CSS, JavaScript |
-| 📱 **[Space Escape Runner Mobile](https://github.com/jeevanhs821/Space-Escape-Runner-)** | 2D arcade mobile game where players dodge falling asteroids using left and right controls. | React Native, Expo |
-| 🌐 **Personal Portfolio** | Personal website showcasing my skills, projects, and development journey. | HTML, CSS |
+### 🛒 Tezly — Grocery Delivery Web App
 
-<p align="center">
-  <a href="https://github.com/jeevanhs821?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-0d1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Explore repositories" />
-  </a>
-</p>
+A modern grocery delivery application inspired by quick-commerce platforms, featuring product discovery, cart management, checkout, orders, and delivery workflows.
+
+**Tech:** HTML, CSS, JavaScript, Node.js, Supabase
+
+🔗 [View Project on GitHub](https://github.com/jeevanhs821/tezlt-rea-blinkit)
+
+### ✍️ AIRScript AI — Real-Time Air Writing Recognition
+
+A touchless writing recognition system that uses hand tracking and deep learning to recognize handwritten letters and numbers through webcam-based air gestures.
+
+**Tech:** Python, OpenCV, MediaPipe, CNN, LSTM
+
+### 🚀 Space Escape Runner
+
+A space-themed runner game featuring obstacles, movement mechanics, and an interactive gameplay experience.
+
+🔗 [View Project on GitHub](https://github.com/jeevanhs821/Space-Escape-Runner)
+
+### 🎮 Space Escape Runner — Mobile Version
+
+Explore the mobile-oriented version of my space runner project.
+
+🔗 [View Project on GitHub](https://github.com/jeevanhs821/Space-Escape-Runner-)
+
+### 🌐 Personal Portfolio
+
+A personal portfolio website showcasing my skills, projects, and developer journey.
+
+**Tech:** HTML, CSS
+
+🔗 [Visit GitHub Profile](https://github.com/jeevanhs821)
 
 ---
 
 ## 📚 Currently Learning
 
-- JavaScript and modern web development
-- Python programming and problem-solving
-- SQL and database fundamentals
-- Full-Stack Development
-- Data Structures & Algorithms
-- Generative AI and AI-powered applications
-- Git, GitHub, and project development workflows
+- Full-Stack Web Development
+- JavaScript and Backend Development
+- SQL and Database Management
+- Generative AI and AI-powered Applications
+- Data Structures and Problem Solving
+- Software Development Best Practices
 
 ---
 
-## 📈 My Developer Journey
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./assets/radar-dark.svg" width="48%" alt="Skills radar" />
-  <img src="./assets/radar-langs-dark.svg" width="48%" alt="Programming languages radar" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jeevanhs821&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanhs821&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 <p align="center">
-  <i>Learning, building, improving — one project at a time.</i>
+  <img src="https://streak-stats.demolab.com?user=jeevanhs821&theme=tokyonight&hide_border=true" width="75%" />
 </p>
 
 ---
@@ -107,28 +122,31 @@ I enjoy exploring new technologies, solving problems, and turning creative ideas
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jeevanhs821/jeevanhs821/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/jeevanhs821/jeevanhs821/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always excited to connect with developers, collaborate on projects, and explore new opportunities.
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/jeevanhs821">
-    <img src="https://img.shields.io/badge/GitHub-Follow_My_Journey-0d1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/jeevan-h-s/">
-    <img src="https://img.shields.io/badge/LinkedIn-Lets_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/jeevanhs821">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:jeevanhs821@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
+---
+
 <p align="center">
-  <code>Building my future, one line of code at a time. 💚</code>
+  <b>💡 Dream • Code • Innovate • Repeat</b>
 </p>
 
 <p align="center">
-  <sub>Designed with passion · Maintained by @jeevanhs821</sub>
+  <i>Thanks for visiting my GitHub profile! Let's build something amazing 🚀</i>
 </p>

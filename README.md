@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/banner-dark.svg" width="100%" alt="Jeevan H S Developer Banner" />
+  <img src="./assets/Jeevan H S_ Neon Coding Dreams.png" width="100%" alt="Jeevan H S Neon Coding Dreams Banner" />
 </p>
 
 <p align="center">
